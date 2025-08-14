@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+desdeo-tools>=1.5
+desdeo-problem>=1.5
