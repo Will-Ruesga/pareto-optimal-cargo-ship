@@ -1,4 +1,4 @@
-# Cargo Ship Pareto Optimization (MS Leiden)
+# Cargo Ship Pareto Optimization
 
 This mini-project approximates the **Pareto-optimal** trade-off for the *Cargo Ship* case: balancing
 1) the ship’s center of gravity (longitudinal + latitudinal) and 2) the ease of unloading (minimizing blocking), under basic loading constraints.
